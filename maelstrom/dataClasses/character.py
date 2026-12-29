@@ -1,11 +1,13 @@
-# TODO fix these in #12 
-# from maelstrom.dataClasses.activeAbilities import AbstractActive, TargetOption
-# from maelstrom.dataClasses.team import Team
+from typing import TYPE_CHECKING
 
 from maelstrom.characters.specification import CharacterSpecification
 from maelstrom.characters.template import CharacterTemplate
 from maelstrom.events import EventPublisher, OnHitEvent
 from maelstrom.string_utils import entab, length_of_longest
+
+if TYPE_CHECKING:
+    from maelstrom.dataClasses.activeAbilities import AbstractActive, TargetOption
+    from maelstrom.dataClasses.team import Team
 
 _STATS = ["control", "resistance", "potency", "luck", "energy"]
 
